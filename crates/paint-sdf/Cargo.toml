@@ -1,0 +1,9 @@
+[package]
+name = "paint-sdf"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+paint-core = { workspace = true }
+glam = { workspace = true }

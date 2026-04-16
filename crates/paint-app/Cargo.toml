@@ -1,0 +1,19 @@
+[package]
+name = "paint-app"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "paint-app"
+path = "src/main.rs"
+
+[dependencies]
+paint-core = { workspace = true }
+paint-sdf = { workspace = true }
+paint-brush = { workspace = true }
+paint-input = { workspace = true }
+paint-render = { workspace = true }
+glam = { workspace = true }
+log = { workspace = true }
+env_logger = { workspace = true }

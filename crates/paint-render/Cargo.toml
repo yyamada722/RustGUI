@@ -1,0 +1,14 @@
+[package]
+name = "paint-render"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+paint-core = { workspace = true }
+paint-sdf = { workspace = true }
+glam = { workspace = true }
+bytemuck = { workspace = true }
+log = { workspace = true }
+wgpu = "22"
+pollster = "0.3"
